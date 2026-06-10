@@ -1,3 +1,4 @@
+
 # Empathy Engine
 
 **Emotion-Aware Text-to-Speech · 100% Free · Runs Locally**
@@ -189,3 +190,6 @@ empathy-engine/
 - Voice cloning via Coqui XTTS
 - User accounts + persistent history database
 - Batch text processing
+=======
+# Empathy-Engine
+>>>>>>> 5972eac470a414f35e0bfaac90d268da7f0e3874
