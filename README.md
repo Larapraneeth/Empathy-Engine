@@ -56,75 +56,7 @@ volume = base + (intensity × volume_modifier)
 
 ---
 
-## Installation & Setup (VS Code)
 
-### 1. Extract the zip and open the folder
-
-```
-File → Open Folder → empathy-engine
-```
-
-### 2. Open the terminal
-
-```
-Ctrl+`
-```
-
-### 3. Create a virtual environment
-
-```bash
-python -m venv venv
-```
-
-### 4. Activate it
-
-Windows:
-```bash
-venv\Scripts\activate
-```
-
-Mac / Linux:
-```bash
-source venv/bin/activate
-```
-
-### 5. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-> First run downloads the HuggingFace emotion model (~300 MB) automatically.
-
-### 6. (Optional) Enable Coqui TTS for higher quality audio
-
-Coqui TTS is free and open-source. To enable it:
-
-```bash
-pip install TTS==0.22.0
-```
-
-Also install FFmpeg for pitch/rate effects:
-
-- **Windows**: Download from https://ffmpeg.org/download.html, add `bin/` to your PATH
-- **Mac**: `brew install ffmpeg`
-- **Linux**: `sudo apt install ffmpeg`
-
-### 7. Run the server
-
-```bash
-uvicorn app.main:app --reload
-```
-
-### 8. Open in browser
-
-```
-http://localhost:8000
-```
-
----
-
-## API Reference
 
 ### POST /generate
 
@@ -190,6 +122,4 @@ empathy-engine/
 - Voice cloning via Coqui XTTS
 - User accounts + persistent history database
 - Batch text processing
-=======
-# Empathy-Engine
->>>>>>> 5972eac470a414f35e0bfaac90d268da7f0e3874
+
