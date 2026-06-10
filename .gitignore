@@ -1,0 +1,12 @@
+﻿venv/
+__pycache__/
+*.pyc
+.env
+.cache/
+.vscode/
+
+static/audio/
+outputs/
+
+*.wav
+*.mp3
